@@ -14,22 +14,22 @@ Macros are stored as JSON at `~/Library/Application Support/TrackpadGestures/mac
 Run unit tests (uses a standalone Swift executable target—no Xcode or `XCTest` required):
 
 ```zsh
-bash TrackpadGestures/scripts/test.sh
+bash scripts/test.sh
 ```
 
 Build the ad-hoc signed `.app` bundle:
 
 ```zsh
-bash TrackpadGestures/scripts/build.sh
+bash scripts/build.sh
 ```
 
 Launch the built app:
 
 ```zsh
-open TrackpadGestures/build/TrackpadGestures.app
+open build/TrackpadGestures.app
 ```
 
-*(If running scripts directly with `./TrackpadGestures/scripts/...`, mark them executable once with `chmod +x TrackpadGestures/scripts/*.sh`.)*
+*(If running scripts directly with `./scripts/...`, mark them executable once with `chmod +x scripts/*.sh`.)*
 
 ## Permissions
 
