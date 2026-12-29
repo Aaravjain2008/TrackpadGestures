@@ -78,3 +78,6 @@ open build/TrackpadGestures.app
   - Verify the HUD fades out ~1 second after the last change, and starting a new slide mid-fade immediately restores it without a stale hide.
   - Enable **Reduce Motion** in System Settings and verify the HUD disappears without fading.
   - Verify no HUD appears when attempting a volume gesture on a non-settable output (e.g., HDMI).
+
+## Credits
+Built with Google Antigravity; planned and reviewed with Claude.
